@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Counter-Strike</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden; /* éviter les scrollbars externes */
+    }
+
+    #embed-frame {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    id="embed-frame"
+    src="https://play-cs.com/fr/"
+    allowfullscreen
+    sandbox="allow-scripts allow-same-origin allow-forms"
+    title="Play CS"
+  ></iframe>
+
+  <script>
+    // Exemple : mettre l'iframe en plein écran via l’API Fullscreen du navigateur
+    const iframe = document.getElementById('embed-frame');
+    function goFullscreen() {
+      if (iframe.requestFullscreen) {
+        iframe.requestFullscreen();
+      } else if (iframe.webkitRequestFullscreen) { /* Safari */
+        iframe.webkitRequestFullscreen();
+      } else if (iframe.msRequestFullscreen) { /* IE11 */
+        iframe.msRequestFullscreen();
+      }
+    }
+
+    // On peut lancer fullscreen au clic sur l'iframe ou autre élément
+    iframe.addEventListener('load', () => {
+      // Décommenter si tu veux activer automatiquement fullscreen
+      // goFullscreen();
+    });
+  </script>
+</body>
+</html>

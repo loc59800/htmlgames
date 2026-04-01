@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTMLGame Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="logo-container">
+        <img src="logo.png" alt="Logo" class="logo">
+    </div>
+    
+    <nav class="menu">
+        <a href="index.html" class="menu-item">
+            <div class="icon-switch"
+                data-default="accueil.png"
+                data-hover="accueil-hover.png"></div>
+            <span>Accueil</span>
+        </a>
+    
+        <a href="categories/pc.html" class="menu-item">
+            <div class="icon-switch"
+                data-default="categories.png"
+                data-hover="categories_hover.png"></div>
+            <span>Catégories</span>
+        </a>
+    
+        <a href="autres.html" class="menu-item selected">
+            <div class="icon-switch"
+                data-default="autres.png"
+                data-hover="autres_hover.png"></div>
+            <span>Plus</span>
+        </a>
+    </nav>
+</header>
+
+<main>
+    <br>
+    <br>
+    <br>
+    <div class="filters">
+        <div class="game">
+            <h1>Contact</h1>
+            <br>
+            <a href="mailto:leo.cuttaia@student-oec.fr">
+                <p class="game-name">Contactez moi!</p>
+            </a>
+        </div>
+        <div class="game">
+            <h1>A propos</h1>
+            <br>
+            <p class="game-name">Ce site à été réalisé par
+            <a href="mailto:leo.cuttaia@student-oec.fr">Léo CUTTAIA</a></p>
+        </div>
+        <div class="game">
+            <h1>Idée de jeu ?</h1>
+            <br>
+            <a href="#form">
+                <p class="game-name">Suggérer un jeu</p>
+            </a>
+        </div>
+    </div>
+    <div class="filters" id="form">
+        <form action="mailto:leo.cuttaia@student-oec.fr" method="post" enctype="text/plain" class="game-form">
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required placeholder="votre.email@exemple.com" />
+            <br />
+            <br />
+            <label for="username">Nom d'utilisateur :</label>
+            <input type="text" id="username" name="username" required placeholder="Votre nom d'utilisateur" />
+            <br />
+            <br />
+            <label for="game-name">Nom du jeu à ajouter :</label>
+            <input type="text" id="game-name" name="gameName" required placeholder="Nom du jeu" />
+            <br />
+            <br />
+            <label for="platform">Plateforme :</label>
+            <select id="platform" name="platform" required>
+                <option value="" disabled selected>Choisissez une plateforme</option>
+                <option value="mobile">Mobile</option>
+                <option value="pc">PC</option>
+                <option value="both">Les deux</option>
+            </select>
+            <br />
+            <br />
+            <label for="game-image">Image du jeu (URL) :</label>
+            <input type="url" id="game-image" name="gameImage" placeholder="https://exemple.com/image.jpg" />
+            <br />
+            <br />
+            <label for="game-link">Lien du jeu :</label>
+            <input type="url" id="game-link" name="gameLink" required placeholder="https://exemple.com/jeu" />
+            <br />
+            <br />
+            <button type="submit">Envoyer</button>
+        </form>
+    </div>
+</body>
+</html>
+
+
+
+

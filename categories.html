@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catégories - HTMLGame Hub</title>
+    <link rel="stylesheet" href="H:/proj/style.css">
+    <link rel="stylesheet" href="styles/categoriecess.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="logo-container">
+        <img src="H:/proj/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <nav class="menu">
+        <a href="H:/proj/index.html" class="menu-item">
+            <div class="icon-switch" data-default="accueil.png" data-hover="accueil-hover.png"></div>
+            <span>Accueil</span>
+        </a>
+        <a href="H:/proj/categories.html" class="menu-item selected">
+            <div class="icon-switch" data-default="categories.png" data-hover="categories-hover.png"></div>
+            <span>Catégories</span>
+        </a>
+        <a href="H:/proj/autres.html" class="menu-item">
+            <div class="icon-switch" data-default="autres.png" data-hover="autres_hover.png"></div>
+            <span>Plus</span>
+        </a>
+    </nav>
+</header>
+    
+
+<main>
+    <div class="choice-container">
+        <button class="choice-btn" onclick="window.location.href='H:/proj/categories/mobile.html'">Version Mobile</button>
+        <button class="choice-btn" onclick="window.location.href='H:/proj/categories/pc.html'">Version PC</button>
+    </div>
+    <!-- FILTRES -->
+    <div class="filters">
+        <label for="category-select">Catégorie :</label>
+        <select id="category-select">
+            <option value="all">Toutes</option>
+            <option value="classiques">Classiques</option>
+            <option value="actions">Actions</option>
+            <option value="course">Course</option>
+        </select>
+
+        <label for="search-input">Rechercher :</label>
+        <input type="text" id="search-input" placeholder="Nom du jeu...">
+
+        <button id="apply-filter">Appliquer</button>
+    </div>
+
+    <!-- SECTION CLASSIQUES -->
+    <section class="category-block" data-category="classiques">
+        <h2 class="category-title">CLASSIQUES</h2>
+        <div class="games-grid">
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/subway.html">
+                    <img src="H:/proj/subway.jpg" class="game-icon">
+                    <p class="game-name">SUBWAY</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/geometry.html">
+                    <img src="H:/proj/geometry.png" class="game-icon">
+                    <p class="game-name">GEOMETRY</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/flappy.html">
+                    <img src="H:/proj/flappy.png" class="game-icon">
+                    <p class="game-name">FLAPPY BIRD</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/snowrider.html">
+                    <img src="H:/proj/snowrider.png" class="game-icon">
+                    <p class="game-name">SNOW RIDER</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/dinorun.html">
+                    <img src="H:/proj/dinorun.png" class="game-icon">
+                    <p class="game-name">DINO RUN</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/minecraft.html">
+                    <img src="H:/proj/minecraft.jfif" class="game-icon">
+                    <p class="game-name">MINECRAFT</p>
+                </a>
+            </div>
+
+            <!-- Jeux fictifs classiques -->
+            <script>
+                for(let i=1;i<=30;i++){
+                    document.write('<div class="game" data-tags="pc"><a href="H:/proj/#"><img src="H:/proj/placeholder.png" class="game-icon"><p class="game-name">CLASSIC GAME '+i+'</p></a></div>');
+                }
+            </script>
+        </div>
+    </section>
+
+    <!-- SECTION ACTIONS -->
+    <section class="category-block" data-category="actions">
+        <h2 class="category-title">ACTIONS</h2>
+        <div class="games-grid">
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/cs.html">
+                    <img src="H:/proj/cs.png" class="game-icon">
+                    <p class="game-name">CS:GO ONLINE</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/doom.html">
+                    <img src="H:/proj/doom.jfif" class="game-icon">
+                    <p class="game-name">DOOM</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/lurkers.html">
+                    <img src="H:/proj/images.jpg" class="game-icon">
+                    <p class="game-name">LURKERS.IO</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/cryzen.html">
+                    <img src="H:/proj/cryzenio.jpg" class="game-icon">
+                    <p class="game-name">CRYZEN.IO</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/proj/fps2/FPS2-main/index.html">
+                    <img src="/proj/fps2/FPS2-main/favicon.png" class="game-icon">
+                    <p class="game-name">FPS2</p>
+                </a>
+            </div>
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/bananabread.html">
+                    <img src="H:/proj/02.jpg" class="game-icon">
+                    <p class="game-name">BANANABREAD</p>
+                </a>
+            </div>
+
+            <!-- Jeux fictifs actions -->
+            <script>
+                for(let i=1;i<=35;i++){
+                    document.write('<div class="game" data-tags="pc"><a href="H:/proj/#"><img src="H:/proj/placeholder.png" class="game-icon"><p class="game-name">ACTION GAME '+i+'</p></a></div>');
+                }
+            </script>
+        </div>
+    </section>
+
+    <!-- SECTION COURSE -->
+    <section class="category-block" data-category="course">
+        <h2 class="category-title">COURSES</h2>
+        <div class="games-grid">
+            <div class="game" data-tags="pc">
+                <a href="H:/proj/outrun.html">
+                    <img src="H:/proj/outrun.jpg">
+                    <p class="game-name">OUTRUN</p>
+                </a>
+            </div>
+            <div class="game" data-tags="mobile pc">
+                <a href="https://sites.google.com/view/staticquasar931/gm3z/steal-a-brainrot-roblox?utm_source=GamesOfTheWeek&utm_medium=referral&utm_campaign=week15_games-of-the-week&utm_content=steal-a-brainrot-roblox-&ref=games-of-the-week">
+                    <img src="H:/proj/brainrot.webp">
+                    <p class="game-name">STEAL A BRAINROT</p>
+                </a>
+            </div>
+            <div class="game">
+                <a href="H:/proj/happywheels.html">
+                    <img src="H:/proj/happywheels.jpg">
+                    <p class="game-name">HAPPY WHEELS</p>
+                </a>
+            </div>
+            <div class="game">
+                <a href="H:/proj/uphill.html">
+                    <img src="H:/proj/UPHILL.png">
+                    <p class="game-name">UPHILL RACING</p>
+                </a>
+            </div>
+            <div class="game">
+                <a href="H:/proj/rageracer.html">
+                    <img src="H:/proj/rage-racer-thumb-2.webp">
+                    <p class="game-name">RAGE RACER</p>
+                </a>
+            </div>
+           <div class="game">
+                <a href="H:/proj/drifthunter.html">
+                    <img src="https://playvio.io/thumbs/drift-hunters-smallthumb.webp">
+                    <p class="game-name">DRIFT HUNTER</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<script>
+    const categorySelect = document.getElementById('category-select');
+    const searchInput = document.getElementById('search-input');
+    const applyBtn = document.getElementById('apply-filter');
+    const sections = document.querySelectorAll('.category-block');
+
+    function normalizeText(text) {
+        return text.toLowerCase()
+                   .normalize("NFD")
+                   .replace(/[\u0300-\u036f]/g, "")
+                   .replace(/\s+/g, "");
+    }
+
+    function filterGames() {
+        const category = normalizeText(categorySelect.value);
+        const searchText = normalizeText(searchInput.value);
+
+        sections.forEach(section => {
+            const sectionCategory = normalizeText(section.getAttribute('data-category'));
+            const games = section.querySelectorAll('.game');
+            let anyVisible = false;
+
+            games.forEach(game => {
+                const gameName = normalizeText(game.querySelector('.game-name').textContent);
+                const matchesCategory = (category === 'all') || (sectionCategory === category);
+                const matchesSearch = gameName.includes(searchText);
+
+                if (matchesCategory && matchesSearch) {
+                    game.style.display = 'block';
+                    anyVisible = true;
+                } else {
+                    game.style.display = 'none';
+                }
+            });
+
+            section.style.display = anyVisible ? 'block' : 'none';
+        });
+    }
+
+    applyBtn.addEventListener('click', filterGames);
+
+    // Afficher tous les jeux au chargement
+    filterGames();
+</script>
+
+</body>
+</html>
